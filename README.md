@@ -1,37 +1,74 @@
-# Hi there, I'm Ashutosh 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Ashutosh Agarwal. Software Engineering Student, UNB. Founder, Screenside Signals. Seeking a Summer 2027 software internship (May–Aug)." src="assets/banner-light.svg" width="100%">
+</picture>
 
-I'm a Software Engineering student at the University of New Brunswick, and I'm looking for a **Summer 2027 software internship** (May to August).
+<p align="center">
+  <a href="https://ashutoshagarwal.ca">ashutoshagarwal.ca</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ashutosh-agarwal-unb/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:ashutosh.agarwal@unb.ca">ashutosh.agarwal@unb.ca</a>
+</p>
 
-## Things I've built
+I'm a Software Engineering student at UNB (BScSwE, expected 2029) and the founder of Screenside Signals, looking for a Summer 2027 software internship. I like building practical tools people can use right away.
 
-[**Screenside**](https://github.com/ashutosh-agarwal-swe/screenside) is a set of 32 PDF tools that run in the browser, live at [screenside.ca](https://screenside.ca). It can merge, split, organize, convert, edit, annotate, sign and redact PDFs, and nothing is uploaded. It uses PDF.js, pdf-lib, JSZip and PptxGenJS. Built with AI-assisted development (coding fixes, security and optimization).
+## Projects
 
-[**Dice Duel**](https://github.com/ashutosh-agarwal-swe/dice-duel) is a two-player Pig dice game in Java. It has three computer opponents, a strategy simulator, and both a text version and a JavaFX version. Written by me; AI used for review and debugging.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://screenside.ca/"><img src="assets/screenside-clip.gif" alt="Screenside, recorded from screenside.ca" width="100%"></a>
+      <h3>Screenside</h3>
+      <p><a href="https://screenside.ca/">Live</a> · <a href="https://github.com/ashutosh-agarwal-swe/screenside">GitHub</a><br>AGPL-3.0</p>
+      <p><sub>JavaScript · Python build · GitHub Actions · automated tests</sub></p>
+      <p>110 free browser tools across PDF, Images, Text and Developer, in English and French; files never leave your device.</p>
+      <p><sub><em>Built with AI-assisted development (coding fixes, security and optimization).</em></sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://draftboard.screenside.ca/"><img src="assets/draftboard-clip.gif" alt="Draftboard editor, recorded from draftboard.screenside.ca" width="100%"></a>
+      <h3>Draftboard</h3>
+      <p><a href="https://draftboard.screenside.ca/">Live</a> · <a href="https://github.com/ashutosh-agarwal-swe/draftboard">GitHub</a><br>AGPL-3.0 + commercial</p>
+      <p><sub>Plain JavaScript · Node.js server · GitHub Actions · automated tests</sub></p>
+      <p>Browser-based design editor for posters, slides, flowcharts and business cards, with optional self-hosted collaboration. Reviewed by a theatre production student.</p>
+      <p><sub><em>Written with AI assistance; directed, reviewed, and tested by me.</em></sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://ashutoshagarwal.ca/coastwise/"><img src="assets/coastwise-still.jpg" alt="Coastwise 3D shipping simulation, from ashutoshagarwal.ca/coastwise" width="100%"></a>
+      <h3>Coastwise</h3>
+      <p><a href="https://ashutoshagarwal.ca/coastwise/">Play</a> · <a href="https://github.com/ashutosh-agarwal-swe/coastwise">GitHub</a><br>MIT · v1.3.0</p>
+      <p><sub>JavaScript · WebGL2 · GitHub Actions · automated tests</sub></p>
+      <p>Low-poly 3D shipping-company simulation on a custom WebGL2 renderer with zero runtime libraries. Play-tested by 3 outside testers from first-year engineering, theatre production and international business.</p>
+      <p><sub><em>Built by AI; reviewed and tested by me.</em></sub></p>
+    </td>
+  </tr>
+</table>
 
-I also like small hardware projects that solve everyday problems. My [**ESP32 Pomodoro timer**](https://github.com/ashutosh-agarwal-swe/esp32-pomodoro-timer) is a touchscreen focus timer with an animated progress graphic, and my [**ESP32 door sign**](https://github.com/ashutosh-agarwal-swe/esp32-door-sign) lets me set my office status with a single tap. Both were built with AI-assisted development: I directed the design, then tested, debugged and tuned them on real hardware.
+### More projects
 
-In previous roles, I built SharePoint sites, a Power Apps workbook and Excel tracking tools (some automated with VBA) to make day-to-day work easier.
+- **[Kit Tracker](https://github.com/ashutosh-agarwal-swe/kit-tracker)** · MIT · Java. Command-line tool to issue, return and report on equipment, built on linked lists I wrote from scratch. Save and load in progress.<br><sub><em>Written by me; AI used for review and debugging.</em></sub>
+- **ESP32 projects:** [Door Sign](https://github.com/ashutosh-agarwal-swe/esp32-door-sign) · [Pomodoro Timer](https://github.com/ashutosh-agarwal-swe/esp32-pomodoro-timer) · MIT · Arduino framework. Two offline ESP32 touchscreen gadgets: a colour-coded door sign with five statuses and a Pomodoro focus timer.<br><sub><em>Both were built with AI-assisted development: I directed the design, then tested, debugged and tuned them on real hardware.</em></sub>
+- **Slackwater** · In development (targeting Steam). Semi-open-world passenger and cargo shipping game with search and rescue missions; an HTML prototype moving to a game engine.<br><sub><em>About 90% built by AI; directed, reviewed, and tested by me.</em></sub>
 
-## What I'm working on
+## Toolbox
 
-Right now I'm building [**Kit Tracker**](https://github.com/ashutosh-agarwal-swe/kit-tracker), a Java tool that tracks the equipment issued to each person, for anyone who manages kit for a group of people. I'm learning Java at UNB and building this one step at a time, so expect regular updates.
+**Languages**
 
-I'm also working on [**Fundy Vessel Tracker**](https://github.com/ashutosh-agarwal-swe/fundy-vessel-tracker), a Python pipeline for AIS ship positions in the Bay of Fundy. It flags transmission gaps, loitering and rendezvous, filtering out poor radio coverage and collector outages, and uses pandas, Matplotlib and Folium. It has been tested on sample data; live collection hasn't started yet. Built with AI-assisted development and human testing/oversight.
+<p>
+  <em>Basic:</em> &nbsp; <img src="https://img.shields.io/badge/Java-0D5C63?style=flat-square&logo=openjdk&logoColor=white" alt="Java">&nbsp; <img src="https://img.shields.io/badge/Python-0D5C63?style=flat-square&logo=python&logoColor=white" alt="Python">&nbsp; <img src="https://img.shields.io/badge/JavaScript-0D5C63?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">&nbsp; <img src="https://img.shields.io/badge/JavaFX-0D5C63?style=flat-square" alt="JavaFX">&nbsp; <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-0D5C63?style=flat-square&logo=html5&logoColor=white" alt="HTML / CSS">
+</p>
 
-## Tools I use
+**Tools**
 
-![Java](https://img.shields.io/badge/Java%20(learning)-0D5C63?style=flat-square)
-![JavaFX](https://img.shields.io/badge/JavaFX-0D5C63?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript%20(basic)-0D5C63?style=flat-square)
-![Python](https://img.shields.io/badge/Python%20(basic)-0D5C63?style=flat-square)
-![Git](https://img.shields.io/badge/Git-0D5C63?style=flat-square)
-![ESP32](https://img.shields.io/badge/ESP32%20%2F%20Arduino-0D5C63?style=flat-square)
-![Power Apps](https://img.shields.io/badge/Power%20Apps-0D5C63?style=flat-square)
-![SharePoint](https://img.shields.io/badge/SharePoint-0D5C63?style=flat-square)
-![Excel / VBA](https://img.shields.io/badge/Excel%20%2F%20VBA-0D5C63?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/Excel%20%2F%20VBA-0D5C63?style=flat-square" alt="Excel / VBA">&nbsp; <img src="https://img.shields.io/badge/SharePoint-0D5C63?style=flat-square" alt="SharePoint">&nbsp; <img src="https://img.shields.io/badge/Power%20Apps-0D5C63?style=flat-square" alt="Power Apps"> &nbsp; <em>Basic:</em> &nbsp; <img src="https://img.shields.io/badge/Power%20Automate-0D5C63?style=flat-square" alt="Power Automate">&nbsp; <img src="https://img.shields.io/badge/Git-0D5C63?style=flat-square&logo=git&logoColor=white" alt="Git">&nbsp; <img src="https://img.shields.io/badge/GitHub%20Actions-0D5C63?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
 
-I've also used Python and R for data analysis with AI assistance, reviewing and verifying the output myself.
+**Hardware**
 
-## Let's connect
+<p>
+  <img src="https://img.shields.io/badge/ESP32-0D5C63?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"> &nbsp; <em>Basic:</em> &nbsp; <img src="https://img.shields.io/badge/Arduino-0D5C63?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+</p>
 
-I'm always happy to chat about software, hardware projects or student opportunities, so feel free to reach out at ashutosh.agarwal@unb.ca or connect with me on [LinkedIn](https://www.linkedin.com/in/ashutosh-agarwal-unb/). Thanks for stopping by!
+<sub>I have also used Python and R for data analysis with AI assistance, reviewing and verifying the output myself.</sub>
+
+I'd be glad to talk about a Summer 2027 software internship. You can reach me by [email](mailto:ashutosh.agarwal@unb.ca) or on [LinkedIn](https://www.linkedin.com/in/ashutosh-agarwal-unb/).
