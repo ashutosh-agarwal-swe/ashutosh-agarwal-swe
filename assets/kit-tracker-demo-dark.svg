@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 368" width="840" height="368" role="img" aria-labelledby="kt-title kt-desc">
+  <title id="kt-title">Kit Tracker — real Java CLI session</title>
+  <desc id="kt-desc">Recorded output from KitTrackerDriver (commit 131f4c7): adding items P-01 Projector, L-04 Laptop 04, and T-02 Tripod, adding Sam Lee and Maya Patel, issuing two items, reporting 2 of 3 items outstanding, saving to and loading from data/kit-tracker.tsv, and quitting.</desc>
+  <style>
+
+    .row { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 14.5px; }
+    .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #D2E8EC; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #8BB4BC; }
+    .txt { fill: #E6EDF3; }
+    .accent { fill: #8ED6D5; }
+    .muted { fill: #8BB4BC; }
+    .terminal { animation: scroll 15s step-end infinite; transform: translateY(0); }
+    .l13 { animation: l13 15s step-end infinite; opacity: 0; } @keyframes l13 { 0% { opacity: 0; } 9.333% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l14 { animation: l14 15s step-end infinite; opacity: 0; } @keyframes l14 { 0% { opacity: 0; } 12.571% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l15 { animation: l15 15s step-end infinite; opacity: 0; } @keyframes l15 { 0% { opacity: 0; } 15.810% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l16 { animation: l16 15s step-end infinite; opacity: 0; } @keyframes l16 { 0% { opacity: 0; } 19.048% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l17 { animation: l17 15s step-end infinite; opacity: 0; } @keyframes l17 { 0% { opacity: 0; } 22.286% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l18 { animation: l18 15s step-end infinite; opacity: 0; } @keyframes l18 { 0% { opacity: 0; } 25.524% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l19 { animation: l19 15s step-end infinite; opacity: 0; } @keyframes l19 { 0% { opacity: 0; } 28.762% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l20 { animation: l20 15s step-end infinite; opacity: 0; } @keyframes l20 { 0% { opacity: 0; } 32.000% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l21 { animation: l21 15s step-end infinite; opacity: 0; } @keyframes l21 { 0% { opacity: 0; } 35.238% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l22 { animation: l22 15s step-end infinite; opacity: 0; } @keyframes l22 { 0% { opacity: 0; } 38.476% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l23 { animation: l23 15s step-end infinite; opacity: 0; } @keyframes l23 { 0% { opacity: 0; } 41.714% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l24 { animation: l24 15s step-end infinite; opacity: 0; } @keyframes l24 { 0% { opacity: 0; } 44.952% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l25 { animation: l25 15s step-end infinite; opacity: 0; } @keyframes l25 { 0% { opacity: 0; } 48.190% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l26 { animation: l26 15s step-end infinite; opacity: 0; } @keyframes l26 { 0% { opacity: 0; } 51.429% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l27 { animation: l27 15s step-end infinite; opacity: 0; } @keyframes l27 { 0% { opacity: 0; } 54.667% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l28 { animation: l28 15s step-end infinite; opacity: 0; } @keyframes l28 { 0% { opacity: 0; } 57.905% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l29 { animation: l29 15s step-end infinite; opacity: 0; } @keyframes l29 { 0% { opacity: 0; } 61.143% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l30 { animation: l30 15s step-end infinite; opacity: 0; } @keyframes l30 { 0% { opacity: 0; } 64.381% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l31 { animation: l31 15s step-end infinite; opacity: 0; } @keyframes l31 { 0% { opacity: 0; } 67.619% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l32 { animation: l32 15s step-end infinite; opacity: 0; } @keyframes l32 { 0% { opacity: 0; } 70.857% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l33 { animation: l33 15s step-end infinite; opacity: 0; } @keyframes l33 { 0% { opacity: 0; } 74.095% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    .l34 { animation: l34 15s step-end infinite; opacity: 0; } @keyframes l34 { 0% { opacity: 0; } 77.333% { opacity: 1; } 99.8%, 100% { opacity: 0; } }
+    @keyframes scroll { 0% { transform: translateY(0); } 12.571% { transform: translateY(-22.5px); } 15.810% { transform: translateY(-45px); } 19.048% { transform: translateY(-67.5px); } 22.286% { transform: translateY(-90px); } 25.524% { transform: translateY(-112.5px); } 28.762% { transform: translateY(-135px); } 32.000% { transform: translateY(-157.5px); } 35.238% { transform: translateY(-180px); } 38.476% { transform: translateY(-202.5px); } 41.714% { transform: translateY(-225px); } 44.952% { transform: translateY(-247.5px); } 48.190% { transform: translateY(-270px); } 51.429% { transform: translateY(-292.5px); } 54.667% { transform: translateY(-315px); } 57.905% { transform: translateY(-337.5px); } 61.143% { transform: translateY(-360px); } 64.381% { transform: translateY(-382.5px); } 67.619% { transform: translateY(-405px); } 70.857% { transform: translateY(-427.5px); } 74.095% { transform: translateY(-450px); } 77.333% { transform: translateY(-472.5px); } 99.8%, 100% { transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .terminal, .row { animation: none !important; }
+      .terminal { transform: translateY(-472.5px) !important; }
+      .row { opacity: 1 !important; }
+    }
+  </style>
+  <defs><clipPath id="terminal-window" clipPathUnits="userSpaceOnUse"><rect x="12" y="36" width="816" height="315"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="839" height="367" rx="10" fill="#102C32" stroke="#234C54"/>
+  <path d="M1 10.5 A9.5 9.5 0 0 1 10.5 1 H829.5 A9.5 9.5 0 0 1 839 10.5 V33 H1 Z" fill="#0B1F24"/>
+  <circle cx="22" cy="17" r="4.5" fill="#8ED6D5" opacity="0.55"/>
+  <circle cx="37" cy="17" r="4.5" fill="#8ED6D5" opacity="0.35"/>
+  <circle cx="52" cy="17" r="4.5" fill="#8ED6D5" opacity="0.22"/>
+  <text class="hdr" x="70" y="21.5">Kit Tracker — recorded Java CLI session</text>
+  <text class="sub" x="820" y="21.5" text-anchor="end">commit 131f4c7 · Java 21</text>
+  <g clip-path="url(#terminal-window)">
+    <g class="terminal">
+      <text class="row l0 accent" x="18" y="53" font-weight="600" xml:space="preserve">$ java -cp classes KitTrackerDriver</text>
+      <text class="row l1 accent" x="18" y="75.5" xml:space="preserve">Kit Tracker</text>
+      <text class="row l2 txt" x="18" y="98" xml:space="preserve">No saved file found. Starting with an empty inventory.</text>
+      <text class="row l3 txt" x="18" y="120.5" xml:space="preserve">1. Add an item</text>
+      <text class="row l4 txt" x="18" y="143" xml:space="preserve">2. Add a person</text>
+      <text class="row l5 txt" x="18" y="165.5" xml:space="preserve">3. Issue an item</text>
+      <text class="row l6 txt" x="18" y="188" xml:space="preserve">4. Return an item</text>
+      <text class="row l7 txt" x="18" y="210.5" xml:space="preserve">5. List what each person has</text>
+      <text class="row l8 txt" x="18" y="233" xml:space="preserve">6. List unassigned items</text>
+      <text class="row l9 txt" x="18" y="255.5" xml:space="preserve">7. Report outstanding items</text>
+      <text class="row l10 txt" x="18" y="278" xml:space="preserve">8. Quit</text>
+      <text class="row l11 txt" x="18" y="300.5" xml:space="preserve">9. Save to file</text>
+      <text class="row l12 txt" x="18" y="323" xml:space="preserve">10. Load from file</text>
+      <text class="row l13" x="18" y="345.5" xml:space="preserve"><tspan class="muted">Choose an option: </tspan><tspan class="accent" font-weight="600">1</tspan></text>
+      <text class="row l14" x="18" y="368" xml:space="preserve"><tspan class="muted">Item tag (e.g. R-01): </tspan><tspan class="accent" font-weight="600">P-01</tspan></text>
+      <text class="row l15" x="18" y="390.5" xml:space="preserve"><tspan class="muted">Description: </tspan><tspan class="accent" font-weight="600">Projector</tspan></text>
+      <text class="row l16 accent" x="18" y="413" xml:space="preserve">Added item P-01.</text>
+      <text class="row l17 muted" x="18" y="435.5" xml:space="preserve">[... repeated menu trimmed; added L-04 Laptop 04, T-02 Tripod, Sam Lee, Maya Patel ...]</text>
+      <text class="row l18" x="18" y="458" xml:space="preserve"><tspan class="muted">Choose an option: </tspan><tspan class="accent" font-weight="600">3</tspan></text>
+      <text class="row l19" x="18" y="480.5" xml:space="preserve"><tspan class="muted">Item tag: </tspan><tspan class="accent" font-weight="600">P-01</tspan></text>
+      <text class="row l20" x="18" y="503" xml:space="preserve"><tspan class="muted">Issue to (name): </tspan><tspan class="accent" font-weight="600">Sam Lee</tspan></text>
+      <text class="row l21 accent" x="18" y="525.5" xml:space="preserve">P-01 issued to Sam Lee.</text>
+      <text class="row l22 muted" x="18" y="548" xml:space="preserve">[... repeated menu trimmed; issued L-04 to Maya Patel ...]</text>
+      <text class="row l23" x="18" y="570.5" xml:space="preserve"><tspan class="muted">Choose an option: </tspan><tspan class="accent" font-weight="600">7</tspan></text>
+      <text class="row l24 txt" x="18" y="593" xml:space="preserve">Outstanding items:</text>
+      <text class="row l25 txt" x="18" y="615.5" xml:space="preserve">    P-01 - Projector    with Sam Lee</text>
+      <text class="row l26 txt" x="18" y="638" xml:space="preserve">    L-04 - Laptop 04    with Maya Patel</text>
+      <text class="row l27 accent" x="18" y="660.5" xml:space="preserve">2 of 3 items outstanding.</text>
+      <text class="row l28 muted" x="18" y="683" xml:space="preserve">[... repeated menu trimmed ...]</text>
+      <text class="row l29" x="18" y="705.5" xml:space="preserve"><tspan class="muted">Choose an option: </tspan><tspan class="accent" font-weight="600">9</tspan></text>
+      <text class="row l30 accent" x="18" y="728" xml:space="preserve">Saved to data/kit-tracker.tsv.</text>
+      <text class="row l31" x="18" y="750.5" xml:space="preserve"><tspan class="muted">Choose an option: </tspan><tspan class="accent" font-weight="600">10</tspan></text>
+      <text class="row l32 accent" x="18" y="773" xml:space="preserve">Loaded data/kit-tracker.tsv. It has replaced the inventory you had.</text>
+      <text class="row l33" x="18" y="795.5" xml:space="preserve"><tspan class="muted">Choose an option: </tspan><tspan class="accent" font-weight="600">8</tspan></text>
+      <text class="row l34 accent" x="18" y="818" xml:space="preserve">Goodbye.</text>
+    </g>
+  </g>
+</svg>
