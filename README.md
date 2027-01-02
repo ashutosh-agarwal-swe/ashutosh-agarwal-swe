@@ -42,7 +42,7 @@ I'm a Software Engineering student at UNB (BScSwE, expected 2029), looking for a
       <a href="https://ashutoshagarwal.ca/coastwise/"><img src="assets/coastwise-still.jpg" alt="Coastwise 3D shipping simulation, from ashutoshagarwal.ca/coastwise" width="100%"></a>
       <h3>Coastwise</h3>
       <p>3D shipping game that runs in your browser. Play-tested by 3 outside testers.</p>
-      <p><a href="https://ashutoshagarwal.ca/coastwise/">Play</a> · <a href="https://github.com/ashutosh-agarwal-swe/coastwise">GitHub</a> · MIT · v1.3.0</p>
+      <p><a href="https://ashutoshagarwal.ca/coastwise/">Play</a> · <a href="https://github.com/ashutosh-agarwal-swe/coastwise">GitHub</a> · MIT</p>
       <details>
         <summary>Stack</summary>
         <p><sub>JavaScript · WebGL2 · GitHub Actions · automated tests</sub></p>
